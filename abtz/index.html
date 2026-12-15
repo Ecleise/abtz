@@ -11,6 +11,7 @@
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <title>Document</title>
     <link rel="stylesheet" href="/styles/globals.css">
+    <link rel="stylesheet" href="/styles/products.css">
 </head>
 
 <body>
@@ -22,8 +23,8 @@
                     <li>Home</li>
                     <li><a href="produtos.html">Products</a></li>
                     <li><a href="sobre.html">Sobre</a></li>
-                    <li>Contacto</li>
-                    <li>Conta</li>
+                    <li><a href="conta.html"><button id="search-toggle" class="search-icon-btn" title="Conta"><i class="fa-solid fa-user"></i></button></i></a> </li>
+                    <li><a href="carinho.html"><button id="search-toggle" class="search-icon-btn" title="Carrinho"><i class="fa-solid fa-cart-shopping"></i></button></a></li>
                      <li><button id="search-toggle" class="search-icon-btn" title="Pesquisar"><i class="fa-solid fa-magnifying-glass"></i></button></li>
                 </ul>
                 <div class="search" id="search-container">
@@ -65,66 +66,146 @@
 
     
         <hr>
-        <div class="container">
-            <div class="card-wrapper swiper">
-                <ul class="card-list swiper-wrapper">
-                    <li class="card-item swiper-slide">
-                        <a href="#" class="card-link">
-                            <img src="/img/images/img1.png" alt="Card Image" class="card-image">
-                            <p class="badge conjunto1">Conjunto 1</p>
-                            <h2 class="card-title">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tenetur,
-                                excepturi? Aliquid iure dolorem accusantium maiores dolores quaerat sint provident ad,
-                                vitae aspernatur rem optio in dignissimos cumque quo fuga dolore.</h2>
-                            <button class="card-button material-symbols-rounded">arrow_forward</button>
-                        </a>
-                    </li>
-                    <li class="card-item swiper-slide">
-                        <a href="#" class="card-link">
-                            <img src="/img/images/img2.png" alt="Card Image" class="card-image">
-                            <p class="badge conjunto2">Conjunto 2</p>
-                            <h2 class="card-title">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tenetur,
-                                excepturi? Aliquid iure dolorem accusantium maiores dolores quaerat sint provident ad,
-                                vitae aspernatur rem optio in dignissimos cumque quo fuga dolore.</h2>
-                            <button class="card-button material-symbols-rounded">arrow_forward</button>
-                        </a>
-                    </li>
-                    <li class="card-item swiper-slide">
-                        <a href="#" class="card-link">
-                            <img src="/img/images/img3 (2).jpg" alt="Card Image" class="card-image">
-                            <p class="badge conjunto3">Conjunto 3</p>
-                            <h2 class="card-title">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tenetur,
-                                excepturi? Aliquid iure dolorem accusantium maiores dolores quaerat sint provident ad,
-                                vitae aspernatur rem optio in dignissimos cumque quo fuga dolore.</h2>
-                            <button class="card-button material-symbols-rounded">arrow_forward</button>
-                        </a>
-                    </li>
-                    <li class="card-item swiper-slide">
-                        <a href="#" class="card-link">
-                            <img src="/img/images/img4.jpg" alt="Card Image" class="card-image">
-                            <p class="badge conjunto4">Conjunto 4</p>
-                            <h2 class="card-title">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tenetur,
-                                excepturi? Aliquid iure dolorem accusantium maiores dolores quaerat sint provident ad,
-                                vitae aspernatur rem optio in dignissimos cumque quo fuga dolore.</h2>
-                            <button class="card-button material-symbols-rounded">arrow_forward</button>
-                        </a>
-                    </li>
-                    <li class="card-item swiper-slide">
-                        <a href="#" class="card-link">
-                            <img src="/img/images/img5.jpg" alt="Card Image" class="card-image">
-                            <p class="badge conjunto5">Conjunto 5</p>
-                            <h2 class="card-title">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tenetur,
-                                excepturi? Aliquid iure dolorem accusantium maiores dolores quaerat sint provident ad,
-                                vitae aspernatur rem optio in dignissimos cumque quo fuga dolore.</h2>
-                            <button class="card-button material-symbols-rounded">arrow_forward</button>
-                        </a>
-                    </li>
-                </ul>
-                <div class="swiper-pagination"></div>
-                <div class="swiper-button-prev"></div>
-                <div class="swiper-button-next"></div>
-            </div>
-        </div>
+       <section class="products" aria-labelledby="products-title">
+  <div class="container">
+
+    <header class="section-header">
+      <h2 id="products-title">Novidades para si</h2>
+      <p>Escolhidas a pensar no seu dia a dia.</p>
     </header>
+
+    <div class="card-wrapper swiper">
+      <ul class="card-list swiper-wrapper">
+
+        <li class="card-item swiper-slide">
+          <article class="product-card">
+            <a href="produtos.html" class="product-link">
+              <div class="product-img">
+                <img src="img/images/products/ab2.jpg"
+                     alt="Sapatilha de corrida Half Running"
+                     loading="lazy">
+                <span class="badge">Sale</span>
+              </div>
+
+              <div class="product-info">
+                <h3 class="product-name">Half Running Shoe</h3>
+                <p class="product-price">
+                  <span class="price-now">2.500 MT</span>
+                  <del class="price-old">3.200 MT</del>
+                </p>
+              </div>
+            </a>
+
+            <button class="wishlist-btn" type="button" aria-label="Adicionar aos favoritos">
+              <i class="fa-solid fa-heart"></i>
+            </button>
+          </article>
+        </li>
+
+        <li class="card-item swiper-slide">
+          <article class="product-card">
+            <a href="produtos.html" class="product-link">
+              <div class="product-img">
+                <img src="img/images/products/ab2.jpg"
+                     alt="Sapatilha de corrida Half Running"
+                     loading="lazy">
+                <span class="badge">Sale</span>
+              </div>
+
+              <div class="product-info">
+                <h3 class="product-name">Half Running Shoe</h3>
+                <p class="product-price">
+                  <span class="price-now">2.500 MT</span>
+                  <del class="price-old">3.200 MT</del>
+                </p>
+              </div>
+            </a>
+
+            <button class="wishlist-btn" type="button" aria-label="Adicionar aos favoritos">
+              <i class="fa-solid fa-heart"></i>
+            </button>
+          </article>
+        </li>
+
+        <li class="card-item swiper-slide">
+          <article class="product-card">
+            <a href="produtos.html" class="product-link">
+              <div class="product-img">
+                <img src="img/images/products/ab2.jpg"
+                     alt="Sapatilha de corrida Half Running"
+                     loading="lazy">
+                <span class="badge">Sale</span>
+              </div>
+
+              <div class="product-info">
+                <h3 class="product-name">Half Running Shoe</h3>
+                <p class="product-price">
+                  <span class="price-now">2.500 MT</span>
+                  <del class="price-old">3.200 MT</del>
+                </p>
+              </div>
+            </a>
+
+            <button class="wishlist-btn" type="button" aria-label="Adicionar aos favoritos">
+              <i class="fa-solid fa-heart"></i>
+            </button>
+          </article>
+        </li>
+
+        <li class="card-item swiper-slide">
+          <article class="product-card">
+            <a href="produtos.html" class="product-link">
+              <div class="product-img">
+                <img src="img/images/products/ab2.jpg"
+                     alt="Sapatilha de corrida Half Running"
+                     loading="lazy">
+                <span class="badge">Sale</span>
+              </div>
+
+              <div class="product-info">
+                <h3 class="product-name">Half Running Shoe</h3>
+                <p class="product-price">
+                  <span class="price-now">2.500 MT</span>
+                  <del class="price-old">3.200 MT</del>
+                </p>
+              </div>
+            </a>
+
+            <button class="wishlist-btn" type="button" aria-label="Adicionar aos favoritos">
+              <i class="fa-solid fa-heart"></i>
+            </button>
+          </article>
+        </li>
+
+        <!-- repete o <li> para cada produto -->
+
+      </ul>
+      <div class="swiper-pagination"></div>
+    </div>
+
+  </div>
+</section>
+                     <a href="produtos.html">
+                        <button class="card-button material-symbols-rounded">arrow_forward</button>
+                     </a>
+                   <script>
+  const swiper = new Swiper(".card-wrapper", {
+    loop: true,
+    spaceBetween: 24,
+    grabCursor: true,
+    pagination: { el: ".swiper-pagination", clickable: true },
+    breakpoints: {
+      0:    { slidesPerView: 1.2 },
+      640:  { slidesPerView: 2 },
+      1024: { slidesPerView: 3 },
+      1280: { slidesPerView: 4 }
+    }
+  });
+
+  document.querySelectorAll(".wishlist-btn").forEach(btn => {
+    btn.addEventListener("click", () => btn.classList.toggle("active"));
+  });
+</script>
 
     <footer class="footer">
         <div class="conteiner">

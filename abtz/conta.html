@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"  />
+    <title>Document</title>
+    <link rel="stylesheet" href="/styles/conta.css">
+    <link rel="stylesheet" href="/styles/globals.css">
+
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="header-inner-content">
+            <h1 class="logo">Abathandaze<span>-Family</span></h1>
+            <nav>
+                <ul>
+                    <li>Home</li>
+                    <li><a href="produtos.html">Products</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="conta.html"><button id="search-toggle" class="search-icon-btn" title="Conta"><i class="fa-solid fa-user"></i></button></i></a> </li>
+                    <li><a href="carinho.html"><button id="search-toggle" class="search-icon-btn" title="Carrinho"><i class="fa-solid fa-cart-shopping"></i></button></a></li>
+                     <li><button id="search-toggle" class="search-icon-btn" title="Pesquisar"><i class="fa-solid fa-magnifying-glass"></i></button></li>
+                </ul>
+                <div class="search" id="search-container">
+                <form action="search.php" method="GET">
+                    
+                    <input type="text" id="search-input" name="q" placeholder="Search..." list="search-suggestions" autocomplete="off">
+                    
+            
+                    <datalist id="search-suggestions">
+                        <option value="Roupas Masculinas">
+                        <option value="Roupas Femininas">
+                        <option value="Calçados">
+                        <option value="Acessórios">
+                        <option value="Novidades Abathandaze">
+                    </datalist>
+
+                    <button type="submit">Ir</button>
+            </nav>
+
+            <marque behavior="" direction="left">
+                <div class="nav-icon-container">
+                    <img src="/img/images/logo.png" />
+                    <img src="/img/images/menu.png" class="menu-button" />
+                </div>
+                </marquee>
+        </div>
+    </div>
+
+    <div class="container-acc">
+        <div class="form-box-acc" id="login-form">
+            <form action="">
+                <h2>Login</h2>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit" name="login">Login</button>
+                <p>Don't have an account? <a href="#" id="register-link">Register</a></p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

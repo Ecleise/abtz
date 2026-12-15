@@ -1,11 +1,11 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Produtos</title>
      <link rel="stylesheet" href="/styles/globals.css">
-     <link rel="stylesheet" href="/styles/products.css">
+     <link rel="stylesheet" href="/styles/product.css">
      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZmH+zLeBuhoNP1a5x5Zl3zV9zzTtmI3UksdQRVvoxMfooAo5tJgyFUV2y6Ww2v1c0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
 </head>
@@ -18,8 +18,8 @@
                     <li><a href="index.html">Home</a></li>
                     <li><a href="produtos.html">Products</a></li>
                     <li><a href="sobre.html">Sobre</a></li>
-                    <li>Contacto</li>
-                    <li>Conta</li>
+                    <li><a href="conta.html"><button id="search-toggle" class="search-icon-btn" title="Conta"><i class="fa-solid fa-user"></i></button></i></a> </li>
+                    <li><a href="carinho.html"><button id="search-toggle" class="search-icon-btn" title="Carrinho"><i class="fa-solid fa-cart-shopping"></i></button></a></li>
                      <li><button id="search-toggle" class="search-icon-btn" title="Pesquisar"><i class="fa-solid fa-magnifying-glass"></i></button></li>
                 </ul>
                 <div class="search" id="search-container">
@@ -50,10 +50,10 @@
     </div>
 
    <section class="hero2 carousel-container">
-  <!-- Container de Slides -->
+
   <div class="carousel-track">
     
-    <!-- Slide 1 -->
+    
     <div class="carousel-slide active">
       <div class="hero-content2">
         <h1>Confira Os Nossos Produtos</h1>
@@ -65,8 +65,8 @@
       </div>
     </div>
 
-    <!-- Slide 2 -->
-    <div class="carousel-slide">
+   
+    <div class="carousel-slide-pr">
       <div class="hero-content2">
         <h1>Nova Coleção Exclusiva</h1>
         <p>Estilo e conforto pensados especialmente para destacar o seu visual.</p>
@@ -77,8 +77,8 @@
       </div>
     </div>
 
-    <!-- Slide 3 -->
-    <div class="carousel-slide">
+   
+    <div class="carousel-slide-pr">
       <div class="hero-content2">
         <h1>Ofertas Especiais</h1>
         <p>Aproveite descontos imperdíveis por tempo limitado.</p>
@@ -91,7 +91,7 @@
 
   </div>
 
-  <!-- Botões de Navegação -->
+
   <button class="carousel-btn prev-btn" aria-label="Slide anterior">
     <i class="fa-solid fa-chevron-left"></i>
   </button>
@@ -99,8 +99,8 @@
     <i class="fa-solid fa-chevron-right"></i>
   </button>
 
-  <!-- Indicadores (Dots) -->
-  <div class="carousel-dots">
+
+  <div class="carousel-dots-pr">
     <span class="dot active" data-index="0"></span>
     <span class="dot" data-index="1"></span>
     <span class="dot" data-index="2"></span>
@@ -111,21 +111,21 @@
         <h2>Produtos em <span>Alta</span></h2>
     </div>
 
-    <div class="products">
+    <div class="products-pr">
 
     
-        <div class="row">
-            <div class="product-img">
-                <img src="img/images/products/1.jpg" alt="Half Running Shoe 1">
-                <div class="product-text">
+        <div class="row-pr">
+            <div class="product-pr-img">
+                <img src="img/images/products/ab2.jpg" alt="Half Running Shoe 1">
+                <div class="product-pr-text">
                     <h5>Sale</h5>
                 </div>
-                <div class="hearter-icon">
+                <div class="hearter-pr-icon">
                     <i class="fa-solid fa-heart"></i>
                 </div>
             </div>
 
-            <div class="rating">
+            <div class="rating-pr">
                 <i class="fa-solid fa-star"></i>
                 <i class="fa-solid fa-star"></i>
                 <i class="fa-solid fa-star"></i>
@@ -134,25 +134,28 @@
                 <i class="fa-solid fa-star-half"></i>
             </div>
 
-            <div class="price">
+            <div class="price-pr">
                 <h4>Half Running</h4>
                 <p>99 - 129 Mzn</p>
             </div>
         </div>
 
-       
-        <div class="row">
-            <div class="product-img">
-                <img src="img/images/products/2.jpg" alt="Half Running Shoe 2">
-                <div class="product-text">
+
+         <div class="products-pr">
+
+    
+        <div class="row-pr">
+            <div class="product-pr-img">
+                <img src="img/images/products/ab2.jpg" alt="Half Running Shoe 1">
+                <div class="product-pr-text">
                     <h5>Sale</h5>
                 </div>
-                <div class="hearter-icon">
+                <div class="hearter-pr-icon">
                     <i class="fa-solid fa-heart"></i>
                 </div>
             </div>
 
-            <div class="rating">
+            <div class="rating-pr">
                 <i class="fa-solid fa-star"></i>
                 <i class="fa-solid fa-star"></i>
                 <i class="fa-solid fa-star"></i>
@@ -161,24 +164,25 @@
                 <i class="fa-solid fa-star-half"></i>
             </div>
 
-            <div class="price">
+            <div class="price-pr">
                 <h4>Half Running</h4>
                 <p>99 - 129 Mzn</p>
             </div>
-        </div>
-        
-         <div class="row">
-            <div class="product-img">
-                <img src="img/images/products/3.jpg" alt="Half Running Shoe 2">
-                <div class="product-text">
+        </div> <div class="products-pr">
+
+    
+        <div class="row-pr">
+            <div class="product-pr-img">
+                <img src="img/images/products/ab2.jpg" alt="Half Running Shoe 1">
+                <div class="product-pr-text">
                     <h5>Sale</h5>
                 </div>
-                <div class="hearter-icon">
+                <div class="hearter-pr-icon">
                     <i class="fa-solid fa-heart"></i>
                 </div>
             </div>
 
-            <div class="rating">
+            <div class="rating-pr">
                 <i class="fa-solid fa-star"></i>
                 <i class="fa-solid fa-star"></i>
                 <i class="fa-solid fa-star"></i>
@@ -187,24 +191,25 @@
                 <i class="fa-solid fa-star-half"></i>
             </div>
 
-            <div class="price">
+            <div class="price-pr">
                 <h4>Half Running</h4>
                 <p>99 - 129 Mzn</p>
             </div>
-        </div>
+        </div> <div class="products-pr">
 
-         <div class="row">
+    
+        <div class="row-pr">
             <div class="product-img">
-                <img src="img/images/products/4.jpg" alt="Half Running Shoe 2">
-                <div class="product-text">
+                <img src="img/images/products/ab2.jpg" alt="Half Running Shoe 1">
+                <div class="product-pr-text">
                     <h5>Sale</h5>
                 </div>
-                <div class="hearter-icon">
+                <div class="hearter-pr-icon">
                     <i class="fa-solid fa-heart"></i>
                 </div>
             </div>
 
-            <div class="rating">
+            <div class="rating-pr">
                 <i class="fa-solid fa-star"></i>
                 <i class="fa-solid fa-star"></i>
                 <i class="fa-solid fa-star"></i>
@@ -213,24 +218,25 @@
                 <i class="fa-solid fa-star-half"></i>
             </div>
 
-            <div class="price">
+            <div class="price-pr">
                 <h4>Half Running</h4>
                 <p>99 - 129 Mzn</p>
             </div>
-        </div>
+        </div> <div class="products-pr">
 
-         <div class="row">
+    
+        <div class="row-pr">
             <div class="product-img">
-                <img src="img/images/products/5.jpg" alt="Half Running Shoe 2">
-                <div class="product-text">
+                <img src="img/images/products/ab2.jpg" alt="Half Running Shoe 1">
+                <div class="product-pr-text">
                     <h5>Sale</h5>
                 </div>
-                <div class="hearter-icon">
+                <div class="hearter-pr-icon">
                     <i class="fa-solid fa-heart"></i>
                 </div>
             </div>
 
-            <div class="rating">
+            <div class="rating-pr">
                 <i class="fa-solid fa-star"></i>
                 <i class="fa-solid fa-star"></i>
                 <i class="fa-solid fa-star"></i>
@@ -239,148 +245,17 @@
                 <i class="fa-solid fa-star-half"></i>
             </div>
 
-            <div class="price">
+            <div class="price-pr">
                 <h4>Half Running</h4>
                 <p>99 - 129 Mzn</p>
             </div>
-        </div>
-
-         <div class="row">
-            <div class="product-img">
-                <img src="img/images/products/6.jpg" alt="Half Running Shoe 2">
-                <div class="product-text">
-                    <h5>Sale</h5>
-                </div>
-                <div class="hearter-icon">
-                    <i class="fa-solid fa-heart"></i>
-                </div>
-            </div>
-
-            <div class="rating">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star-half"></i>
-            </div>
-
-            <div class="price">
-                <h4>Half Running</h4>
-                <p>99 - 129 Mzn</p>
-            </div>
-        </div>
-
-         <div class="row">
-            <div class="product-img">
-                <img src="img/images/products/7.jpg" alt="Half Running Shoe 2">
-                <div class="product-text">
-                    <h5>Sale</h5>
-                </div>
-                <div class="hearter-icon">
-                    <i class="fa-solid fa-heart"></i>
-                </div>
-            </div>
-
-            <div class="rating">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star-half"></i>
-            </div>
-
-            <div class="price">
-                <h4>Half Running</h4>
-                <p>99 - 129 Mzn</p>
-            </div>
-        </div>
-
-         <div class="row">
-            <div class="product-img">
-                <img src="img/images/products/8.jpg" alt="Half Running Shoe 2">
-                <div class="product-text">
-                    <h5>Sale</h5>
-                </div>
-                <div class="hearter-icon">
-                    <i class="fa-solid fa-heart"></i>
-                </div>
-            </div>
-
-            <div class="rating">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star-half"></i>
-            </div>
-
-            <div class="price">
-                <h4>Half Running</h4>
-                <p>99 - 129 Mzn</p>
-            </div>
-        </div>
-
-         <div class="row">
-            <div class="product-img">
-                <img src="img/images/products/1 (1).jpg" alt="Half Running Shoe 2">
-                <div class="product-text">
-                    <h5>Sale</h5>
-                </div>
-                <div class="hearter-icon">
-                    <i class="fa-solid fa-heart"></i>
-                </div>
-            </div>
-
-            <div class="rating">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star-half"></i>
-            </div>
-
-            <div class="price">
-                <h4>Half Running</h4>
-                <p>99 - 129 Mzn</p>
-            </div>
-        </div>
-
-         <div class="row">
-            <div class="product-img">
-                <img src="img/images/products/8.jpg" alt="Half Running Shoe 2">
-                <div class="product-text">
-                    <h5>Sale</h5>
-                </div>
-                <div class="hearter-icon">
-                    <i class="fa-solid fa-heart"></i>
-                </div>
-            </div>
-
-            <div class="rating">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star-half"></i>
-            </div>
-
-            <div class="price">
-                <h4>Half Running</h4>
-                <p>99 - 129 Mzn</p>
-            </div>
-        </div>
-       
+        </div>       
 
     </div>
 </section>
 
-<section class="client-reviews">
-    <div class="reviews">
+<section class="client-pr-reviews">
+    <div class="review-pr">
         <h3>Client Reviews</h3>
         <img src="img/images/products/bl-2.png" alt="">
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto unde, ipsum accusamus at culpa iste cumque natus exercitationem necessitatibus facilis aliquid aperiam deleniti reiciendis. Minima labore magni assumenda pariatur aperiam.</p>
@@ -391,13 +266,13 @@
     </div>
 </section>
 
-<section class="update-news">
-       <div class="up-center-text">
+<section class="update-news-pr">
+       <div class="up-center-text-pr">
         <h2>New Updates</h2>
        </div>
 
-       <div id="update-news" class="update-cart">
-         <div class="cart">
+       <div id="update-news-pr" class="update-cart-pr">
+         <div class="cart-pr">
             <img src="img/images/products/bl-1.png" alt="">
             <h5>26 jan </h5>
             <h4> Vamos Começar As vendas Vocacionais Neste Veraáo </h4>
@@ -408,7 +283,7 @@
          </div>
 
          <div class="update-cart">
-         <div class="cart">
+         <div class="cart-pr">
             <img src="img/images/products/bl-2.png" alt="">
             <h5>26 jan </h5>
             <h4> Vamos Começar As vendas Vocacionais Neste Veraáo </h4>
@@ -433,16 +308,16 @@
 </section>
 
 
-<section class="contact">
-    <div class="contact-info">
-        <div class="first-info">
+<section class="contact-pr">
+    <div class="contact-info-pr">
+        <div class="first-info-pr">
             <img src="img/images/logo.png" alt="">
 
             <p>3245 Grant Street Longview, <br> TX united kingdom 765378</p>
             <p><b>+258</b> 876765152</p>
             <p>abathandazefamily@gmail.com</p>
 
-            <div class="social-icon">
+            <div class="social-icon-pr">
                 <a href="#" ><i class="fa-brands fa-facebook"></i></a>
                 <a href="#" ><i class="fa-brands fa-instagram"></i>
                 </a><a href="#" ><i class="fa-brands fa-youtube"></i></a>

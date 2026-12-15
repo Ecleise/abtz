@@ -1,8 +1,6 @@
 import Swiper from 'https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.mjs';
 
-// ==========================================
-// 1. INICIALIZAÇÃO DO SWIPER (Produtos)
-// ==========================================
+
 const swiperElement = document.querySelector('.swiper');
 if (swiperElement) {
   const swiper = new Swiper('.swiper', {
@@ -29,9 +27,7 @@ if (swiperElement) {
   });
 }
 
-// ==========================================
-// 2. FUNCIONALIDADE DE PESQUISA (Search Toggle)
-// ==========================================
+
 const searchToggle = document.getElementById('search-toggle');
 const searchContainer = document.getElementById('search-container');
 const searchInput = document.getElementById('search-input');
@@ -52,9 +48,7 @@ if (searchToggle && searchContainer && searchInput) {
   });
 }
 
-// ==========================================
-// 3. CARROSSEL HERO CUSTOMIZADO
-// ==========================================
+
 function initHeroCarousel() {
   const slides = document.querySelectorAll('.carousel-slide');
   const dots = document.querySelectorAll('.dot');
@@ -62,11 +56,11 @@ function initHeroCarousel() {
   const nextBtn = document.querySelector('.next-btn');
   const carouselContainer = document.querySelector('.carousel-container');
 
-  // Se não houver carrossel nesta página específica, encerra esta função sem erro
+ 
   if (!slides.length || !prevBtn || !nextBtn) return;
 
   let currentIndex = 0;
-  const autoSlideInterval = 5000; // 5 segundos
+  const autoSlideInterval = 5000; // 
   let slideTimer;
 
   function showSlide(index) {
@@ -129,9 +123,104 @@ function initHeroCarousel() {
   startAutoSlide();
 }
 
-// Executa o carrossel garantindo compatibilidade com módulos ES
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', initHeroCarousel);
 } else {
   initHeroCarousel();
 }
+
+const product = [
+  {
+    id: 0,
+    image: 'https://learning-axis.com/wp-content/uploads/2025/05/gg-1.webp',
+    title: 'Z Flip Foldable Mobile',
+    price: 120,
+  },
+  {
+    id: 1,
+    image: 'https://learning-axis.com/wp-content/uploads/2025/05/hh-2.webp',
+    title: 'Air Pods Pro',
+    price: 60,
+  },
+  {
+    id: 2,
+    image: 'https://learning-axis.com/wp-content/uploads/2025/05/ee-3.webp',
+    title: '250D DSLR Camera',
+    price: 230,
+  },
+  {
+    id: 3,
+    image: 'https://learning-axis.com/wp-content/uploads/2025/05/aa-1.webp',
+    title: 'Head Phones',
+    price: 100,
+  }
+];
+const categories = [...new Set(product.map((item) => { return item }))]
+let i = 0;
+document.getElementById('root').innerHTML = categories.map((item) => {
+  var { image, title, price } = item;
+  return (
+    `<div class='box'>
+      <div class='img-box'>
+        <img class='images' src=${image}></img>
+      </div>
+      <div class='bottom'>
+        <p>${title}</p>
+        <h2>$ ${price}.00</h2>` +
+        "<button onclick='addtocart(" + (i++) + ")'>Add to cart</button>" +
+      `</div>
+    </div>`
+  )
+}).join('')
+
+var cart = [];
+
+function addtocart(a) {
+  cart.push({ ...categories[a] });
+  displaycart();
+}
+function delElement(a) {
+  cart.splice(a, 1);
+  displaycart();
+}
+
+const CART_KEY = "cart";
+
+const getCart  = () => JSON.parse(localStorage.getItem(CART_KEY)) || [];
+const formatMT = n => n.toLocaleString("pt-PT") + " MT";
+
+function saveCart(cart) {
+  localStorage.setItem(CART_KEY, JSON.stringify(cart));
+  updateCartCount();
+}
+
+function updateCartCount() {
+  const total = getCart().reduce((soma, item) => soma + item.qty, 0);
+  document.querySelectorAll(".cart-count").forEach(el => {
+    el.textContent = total;
+    el.hidden = total === 0;      // esconde a bolinha se estiver vazio
+  });
+}
+
+function addToCart(product) {
+  const cart = getCart();
+  const existing = cart.find(item => item.id === product.id);
+  if (existing) existing.qty++;           // já existe: só aumenta
+  else cart.push({ ...product, qty: 1 }); // novo: adiciona
+  saveCart(cart);
+}
+
+// Um único "ouvinte" para todos os botões (funciona bem com o Swiper em loop)
+document.addEventListener("click", e => {
+  const btn = e.target.closest(".add-to-cart");
+  if (!btn) return;
+  addToCart({
+    id: btn.dataset.id,
+    name: btn.dataset.name,
+    price: Number(btn.dataset.price),
+    img: btn.dataset.img
+  });
+});
+
+updateCartCount(); // ao abrir qualquer página
+
